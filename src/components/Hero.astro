@@ -1,0 +1,63 @@
+---
+import { personal } from '../data/portfolio';
+import { Github, Linkedin, Mail } from 'lucide-astro';
+---
+
+<section id="hero" class="min-h-screen flex items-center justify-center px-6 py-20">
+  <div class="max-w-3xl mx-auto text-center">
+    <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-text-primary mb-4 animate-fade-in">
+      {personal.name}
+    </h1>
+
+    <p class="text-lg md:text-xl text-text-secondary mb-2 animate-fade-in animate-delay-100">
+      {personal.headline} | <span class="text-text-primary">{personal.tagline}</span>
+    </p>
+
+    <p class="text-base md:text-lg text-text-secondary mb-8 animate-fade-in animate-delay-200">
+      {personal.description}
+    </p>
+
+    <div class="flex flex-col sm:flex-row gap-4 justify-center mb-10 animate-fade-in animate-delay-300">
+      <a
+        href="#projects"
+        class="px-8 py-3 bg-accent text-background font-medium hover:opacity-90 transition-opacity"
+      >
+        View Projects
+      </a>
+      <a
+        href="#contact"
+        class="px-8 py-3 border border-accent text-accent font-medium hover:bg-accent hover:text-background transition-colors"
+      >
+        Contact Me
+      </a>
+    </div>
+
+    <div class="flex gap-6 justify-center animate-fade-in animate-delay-400">
+      <a
+        href={personal.social.github}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-text-secondary hover:text-accent transition-colors"
+        aria-label="GitHub"
+      >
+        <Github class="w-5 h-5" />
+      </a>
+      <a
+        href={personal.social.linkedin}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-text-secondary hover:text-accent transition-colors"
+        aria-label="LinkedIn"
+      >
+        <Linkedin class="w-5 h-5" />
+      </a>
+      <a
+        href={`mailto:${personal.email}`}
+        class="text-text-secondary hover:text-accent transition-colors"
+        aria-label="Email"
+      >
+        <Mail class="w-5 h-5" />
+      </a>
+    </div>
+  </div>
+</section>

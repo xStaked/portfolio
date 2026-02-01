@@ -1,46 +1,47 @@
-# Astro Starter Kit: Basics
+# Portfolio - Sergio Alejandro Romero Rivera
 
-```sh
-pnpm create astro@latest -- --template basics
+Minimalist developer portfolio built with Astro and Tailwind CSS.
+
+## Setup
+
+```bash
+pnpm install
+pnpm dev          # Start dev server at localhost:4321
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Build & Deploy
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+```bash
+pnpm build        # Build to ./dist/
+pnpm preview      # Preview build locally
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+For Vercel deployment, connect your repository and it will auto-detect Astro settings.
 
-## 🧞 Commands
+## Customization
 
-All commands are run from the root of the project, from a terminal:
+Edit content in `src/data/portfolio.ts`:
+- Personal info and social links
+- About section
+- Projects (featured and other)
+- Work experience
+- Tech stack
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
+Update domain in `astro.config.mjs` for canonical URLs.
 
-## 👀 Want to learn more?
+## Project Structure
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+```
+src/
+├── pages/index.astro      # Main page
+├── layouts/Layout.astro   # Base HTML layout
+├── components/            # Hero, About, Projects, Experience, etc.
+├── data/portfolio.ts      # All content data
+└── styles/global.css      # Tailwind config
+```
+
+## Tech Stack
+
+- [Astro](https://astro.build) - Static site generator
+- [Tailwind CSS](https://tailwindcss.com) - Styling
+- [Lucide](https://lucide.dev) - Icons

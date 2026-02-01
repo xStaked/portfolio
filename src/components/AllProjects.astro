@@ -1,0 +1,16 @@
+---
+import { otherProjects } from '../data/portfolio';
+import ProjectCard from './ProjectCard.astro';
+---
+
+<section id="more-projects" class="py-20 px-6 bg-background-alt">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-2xl md:text-3xl font-bold mb-10 text-text-primary">More Projects</h2>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      {otherProjects.map((project) => (
+        <ProjectCard project={project} />
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,42 @@
+---
+import { personal } from '../data/portfolio';
+import { Github, Linkedin, Mail } from 'lucide-astro';
+
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="py-10 px-6 border-t border-border">
+  <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+    <p class="text-sm text-text-secondary">
+      &copy; {currentYear} {personal.name}. Built with Astro.
+    </p>
+
+    <div class="flex gap-6">
+      <a
+        href={personal.social.github}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-text-secondary hover:text-accent transition-colors"
+        aria-label="GitHub"
+      >
+        <Github class="w-4 h-4" />
+      </a>
+      <a
+        href={personal.social.linkedin}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-text-secondary hover:text-accent transition-colors"
+        aria-label="LinkedIn"
+      >
+        <Linkedin class="w-4 h-4" />
+      </a>
+      <a
+        href={`mailto:${personal.email}`}
+        class="text-text-secondary hover:text-accent transition-colors"
+        aria-label="Email"
+      >
+        <Mail class="w-4 h-4" />
+      </a>
+    </div>
+  </div>
+</footer>
